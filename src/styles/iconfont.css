@@ -1,0 +1,95 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 4665778 */
+  src: url('iconfont.woff2?t=1729591292635') format('woff2'),
+       url('iconfont.woff?t=1729591292635') format('woff'),
+       url('iconfont.ttf?t=1729591292635') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-weibiaoti1:before {
+  content: "\e62f";
+}
+
+.icon-fuzhi:before {
+  content: "\e614";
+}
+
+.icon-liucheng:before {
+  content: "\e613";
+}
+
+.icon-wenjian:before {
+  content: "\e60f";
+}
+
+.icon-jianpan:before {
+  content: "\e610";
+}
+
+.icon-changan:before {
+  content: "\e611";
+}
+
+.icon-zanting:before {
+  content: "\e612";
+}
+
+.icon-shangchuanshibai:before {
+  content: "\e605";
+}
+
+.icon-zanting01:before {
+  content: "\e60e";
+}
+
+.icon-fasong:before {
+  content: "\e607";
+}
+
+.icon-guanbi:before {
+  content: "\e60d";
+}
+
+.icon-shengyin-off:before {
+  content: "\e603";
+}
+
+.icon-yinpin:before {
+  content: "\e604";
+}
+
+.icon-bofangshengyin:before {
+  content: "\e606";
+}
+
+.icon-wendang:before {
+  content: "\e608";
+}
+
+.icon-zimu-off:before {
+  content: "\e609";
+}
+
+.icon-paizhao:before {
+  content: "\e60a";
+}
+
+.icon-zimu-on:before {
+  content: "\e60b";
+}
+
+.icon-fankui:before {
+  content: "\e60c";
+}
+
+.icon-a-kafei_huaban4:before {
+  content: "\e629";
+}
+

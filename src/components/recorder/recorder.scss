@@ -1,0 +1,58 @@
+@use "sass:math";
+
+// 自定义生成浮点数范围内随机数的函数
+@function random-float($min, $max) {
+  $random-int: random($max * 100 - $min * 100 + 1) + $min * 100;
+  @return math.div($random-int, 100);
+}
+
+// 自定义生成高度的函数
+@function random-height($min, $max) {
+  @return #{random($max - $min) + $min}px;
+}
+
+.recorder-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  // background: url(../../assets/images/home/voice-bg.png) no-repeat;
+  // background-size: 100%;
+  background: radial-gradient( 535% 117% at 51% -13%, #CEDEDB 0%, #C8D3D3 19%, #89968E 52%, #D6E3E2 100%), linear-gradient( 180deg, rgba(255,255,255,0) 0%, rgba(0,0,0,0.17) 100%);
+  border-radius: 30px;
+  // border: 1px solid;
+  border-image: linear-gradient(180deg, rgba(221, 235, 245, 0.2), rgba(255, 255, 255, 0.69)) 1 1;
+  padding: 0 30px;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  @for $i from 1 through 8 {
+    @keyframes waveGroup#{$i} {
+      0%, 100% {
+        height: 6;
+      }
+      50% {
+        height: #{random-height(20, 30)};
+      }
+    }
+
+    .line:nth-child(n + #{4 * ($i - 1) + 1}) {
+      animation: waveGroup#{$i} #{random-float(0.4, 1)}s infinite ease-in-out;
+    }
+  }
+
+  .line {
+    width: 4px;
+    border-radius: 2px;
+    height: 6px;
+    background: #fff;
+    animation: wave 1s infinite ease-in-out;
+
+    &:nth-child(odd) {
+      animation-duration: 1.2s;
+    }
+  }
+}
